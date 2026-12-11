@@ -20,23 +20,19 @@ namespace Practica7
         public VentanaPreparacion(Pedido pedido)
         {
             InitializeComponent();
-
-            // Asignación al DataContext para permitir el enlace de datos (Binding) con los controles
             this.DataContext = pedido;
         }
 
-        private void BtnConfirmar_Click(object sender, RoutedEventArgs e)
+    private void btnConfirmar_Click(object sender, RoutedEventArgs e)
         {
-            // DialogResult = true indica a la ventana principal que se confirmó la preparación
             this.DialogResult = true;
             this.Close();
         }
+    }
 
-        private void BtnCancelar_Click(object sender, RoutedEventArgs e)
+    private void btnCancelar_Click(object sender, RoutedEventArgs e)
         {
-            // DialogResult = false indica cancelación, por lo que el pedido no se mueve
             this.DialogResult = false;
             this.Close();
         }
-    }
 }

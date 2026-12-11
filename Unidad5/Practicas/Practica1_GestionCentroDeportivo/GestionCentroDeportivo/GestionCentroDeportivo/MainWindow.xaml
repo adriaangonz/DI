@@ -1,0 +1,102 @@
+﻿<Window x:Class="GestionCentroDeportivo.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:GestionCentroDeportivo"
+        xmlns:comp="clr-namespace:GestionCentroDeportivo.Componentes"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+
+    <ScrollViewer VerticalScrollBarVisibility="Auto">
+
+        <StackPanel Margin="20">
+
+            <TextBlock Text="Gestión del centro deportivo"
+                       FontSize="25"
+                       FontWeight="Bold"
+                       Margin="0,0,0,20"/>
+
+            <!-- ACTIVIDADES DEPORTIVAS -->
+
+            <TextBlock Text="Actividades deportivas"
+                       FontSize="18"
+                       FontWeight="Bold"
+                       Margin="0,0,0,10"/>
+
+            <Grid>
+
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+
+                <comp:TarjetaActividad x:Name="actividad1" Grid.Column="0" Margin="0,0,5,0" NombreActividad="Spinning" Horario="Lunes y miércoles, 17:00" TextoBoton="Seleccionar"/>
+
+                <comp:TarjetaActividad x:Name="actividad2" Grid.Column="1" Margin="5,0,0,0"/>
+
+            </Grid>
+
+            <!-- ACTIVIDAD SELECCIONADA -->
+
+            <Border Background="White"
+                    CornerRadius="6"
+                    Padding="12"
+                    Margin="0,15,0,20">
+
+                <StackPanel>
+
+                    <TextBlock Text="Actividad seleccionada:"
+                               FontWeight="Bold"/>
+
+                    <TextBlock x:Name="txtActividadSeleccionada"
+                               Text="Ninguna actividad"
+                               FontSize="16"
+                               Margin="0,5,0,10"/>
+
+                    <Button x:Name="btnCancelar"
+                            Content="Cancelar selección"
+                            HorizontalAlignment="Left"
+                            Padding="10,5"
+                            Click="btnCancelar_Click"/>
+
+                </StackPanel>
+
+            </Border>
+
+            <!-- INSTALACIONES DEPORTIVAS -->
+
+            <TextBlock Text="Instalaciones deportivas"
+                       FontSize="18"
+                       FontWeight="Bold"
+                       Margin="0,0,0,10"/>
+
+            <comp:PanelInstalacion x:Name="instalacion1" NombreInstalacion="Piscina" Disponible="True" Margin="0,0,0,10"/>
+
+            <comp:PanelInstalacion x:Name="instalacion2"/>
+
+            <!-- ÚLTIMA ACCIÓN -->
+
+            <Border Background="#E5E9ED"
+                    CornerRadius="6"
+                    Padding="12"
+                    Margin="0,20,0,0">
+
+                <StackPanel>
+
+                    <TextBlock Text="Última acción realizada:"
+                               FontWeight="Bold"/>
+
+                    <TextBlock x:Name="txtUltimaAccion"
+                               Text="Ninguna acción realizada"
+                               TextWrapping="Wrap"
+                               Margin="0,5,0,0"/>
+
+                </StackPanel>
+
+            </Border>
+
+        </StackPanel>
+
+    </ScrollViewer>
+</Window>

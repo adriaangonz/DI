@@ -20,8 +20,7 @@
         <TextBlock x:Name="tbCliente" Grid.Row="0" Grid.Column="1" VerticalAlignment="Center" Text="{Binding Cliente}"/>
 
         <Label Content="Dispositivo:" Grid.Row="1" Grid.Column="0" FontWeight="Bold"/>
-        <!-- TODO XAML 12: Enlaza Text="{Binding Dispositivo}" en este TextBlock -->
-        <TextBlock x:Name="tbDispositivo" Grid.Row="1" Grid.Column="1" VerticalAlignment="Center"/>
+        <TextBlock x:Name="tbDispositivo" Grid.Row="1" Grid.Column="1" VerticalAlignment="Center" Text="{Binding Dispositivo}"/>
 
         <Label Content="Estado:" Grid.Row="2" Grid.Column="0" FontWeight="Bold" Margin="0,8,0,0"/>
         <ComboBox x:Name="cbEstado" Grid.Row="2" Grid.Column="1" Margin="0,8,0,0" Height="26">
@@ -35,9 +34,8 @@
                  AcceptsReturn="True" TextWrapping="Wrap" VerticalScrollBarVisibility="Auto"/>
 
         <StackPanel Grid.Row="4" Grid.Column="0" Grid.ColumnSpan="2" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,14,0,0">
-            <!-- TODO XAML 13: Enlaza los eventos Click de btnGuardar y btnCancelar -->
-            <Button x:Name="btnGuardar" Content="Guardar" Width="90" Height="30" Margin="0,0,10,0" FontWeight="SemiBold"/>
-            <Button x:Name="btnCancelar" Content="Cancelar" Width="90" Height="30"/>
+            <Button x:Name="btnGuardar" Content="Guardar" Width="90" Height="30" Margin="0,0,10,0" FontWeight="SemiBold" Click="btnGuardar_Click"/>
+            <Button x:Name="btnCancelar" Content="Cancelar" Width="90" Height="30" Click="btnCancelar_Click"/>
         </StackPanel>
     </Grid>
 </Window>

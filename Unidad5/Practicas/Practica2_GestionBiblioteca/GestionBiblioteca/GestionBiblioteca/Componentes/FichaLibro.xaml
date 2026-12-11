@@ -1,0 +1,71 @@
+<UserControl x:Class="GestionBiblioteca.Componentes.FichaLibro"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             mc:Ignorable="d"
+             d:DesignHeight="240" d:DesignWidth="800">
+    <Border Background="White"
+            BorderBrush="#CBD5E1"
+            BorderThickness="1"
+            CornerRadius="8"
+            Padding="16">
+        <StackPanel>
+            <DockPanel LastChildFill="True" Margin="0,0,0,8">
+                <TextBlock x:Name="txtEstado"
+                           Text="Disponible"
+                           FontSize="13"
+                           FontWeight="Bold"
+                           DockPanel.Dock="Right"
+                           VerticalAlignment="Center"
+                           Visibility="Collapsed"/>
+
+                <TextBlock x:Name="txtTitulo"
+                           Text="Ningún libro seleccionado"
+                           Foreground="#0F172A"
+                           FontSize="18"
+                           FontWeight="Bold"
+                           TextWrapping="Wrap"/>
+            </DockPanel>
+
+            <StackPanel Orientation="Horizontal" Margin="0,0,0,8">
+                <TextBlock Text="Autor: " FontWeight="SemiBold" Foreground="#334155"/>
+                <TextBlock x:Name="txtAutor" Text="—" Foreground="#475569" Margin="0,0,18,0"/>
+
+                <TextBlock Text="Género: " FontWeight="SemiBold" Foreground="#334155"/>
+                <TextBlock x:Name="txtGenero" Text="—" Foreground="#475569"/>
+            </StackPanel>
+
+            <TextBlock x:Name="txtDescripcion"
+                       Text="Selecciona un libro del catálogo para consultar su información y gestionar préstamos o devoluciones."
+                       Foreground="#475569"
+                       TextWrapping="Wrap"
+                       Margin="0,0,0,14"/>
+
+            <StackPanel Orientation="Horizontal">
+                <Button x:Name="btnPrestar"
+                        Content="Prestar libro"
+                        Background="#0EA5E9"
+                        Foreground="White"
+                        FontWeight="SemiBold"
+                        Padding="12,6"
+                        Margin="0,0,10,0"
+                        BorderThickness="0"
+                        IsEnabled="False"
+                        Cursor="Hand"
+                        Click="btnPrestar_Click"/>
+
+                <Button x:Name="btnDevolver"
+                        Content="Devolver libro"
+                        Background="#10B981"
+                        Foreground="White"
+                        FontWeight="SemiBold"
+                        Padding="12,6"
+                        BorderThickness="0"
+                        IsEnabled="False"
+                        Cursor="Hand"
+                        Click="btnDevolver_Click"/>
+            </StackPanel>
+        </StackPanel>
+    </Border>
+</UserControl>
